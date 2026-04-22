@@ -1,0 +1,1 @@
+Note Student Helper is a web-based learning resource portal built with Flask and MongoDB that allows students and teachers to upload, search, preview, and download study materials. The platform also includes an AI assistant to help students understand concepts and improve their learning experience.
